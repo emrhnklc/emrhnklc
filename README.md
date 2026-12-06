@@ -6,8 +6,7 @@ I enjoy building real-world software products, improving application performance
 
 ## What I'm working on
 
-- **Podyum** — A social fashion app with outfit comparisons, voting, profiles, and themed challenges. Built with **React Native, Expo, TypeScript, NestJS, and Prisma**. Mobile integrations are still in development. [Explore the repository](https://github.com/emrhnklc/Podyum).
-- **Trimly** — A mobile appointment and business management platform for customers and barbershop businesses. Built with **React Native and Expo**. *In development; source code is private.*
+- **TırasOn** — A mobile appointment and business management platform for customers and barbershop businesses. Built with **React Native and Expo**. *In development; source code is private.*
 
 ## Experience
 
